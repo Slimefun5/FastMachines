@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Ogień, który nigdy nie gaśnie.'
-  name: '&4Wieczny ogień'
+  name: 'Wieczny ogień'
   type:
   - '&7&oSurowiec'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Bardziej użyteczny Starożytny ołtarz.'
-  name: '&aSzybki starożytny ołtarz'
+  name: 'Szybki starożytny ołtarz'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Bardziej użyteczna Kuźnia zbroi.'
-  name: '&aSzybka kuźnia zbroi'
+  name: 'Szybka kuźnia zbroi'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Bardziej użyteczny Kompostownik.'
-  name: '&aSzybki kompostownik'
+  name: 'Szybki kompostownik'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Bardziej użyteczna Sprężarka.'
-  name: '&aSzybka sprężarka'
+  name: 'Szybka sprężarka'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Rdzeń Szybkiej maszyny.'
-  name: '&bSzybki rdzeń'
+  name: 'Szybki rdzeń'
   type:
   - '&7&oSurowiec'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Bardziej użyteczny stół rzemieślniczy vanilla.'
-  name: '&aSzybki stół rzemieślniczy'
+  name: 'Szybki stół rzemieślniczy'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Bardziej użyteczny Ulepszony stół rzemieślniczy.'
-  name: '&aSzybki ulepszony stół rzemieślniczy'
+  name: 'Szybki ulepszony stół rzemieślniczy'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Bardziej użyteczny piec vanilla.'
-  name: '&aSzybki piec'
+  name: 'Szybki piec'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Bardziej użyteczne Żarno.'
-  name: '&aSzybkie żarno'
+  name: 'Szybkie żarno'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Bardziej użyteczny Nieskończony stół roboczy.'
-  name: '&aSzybki nieskończony stół roboczy'
+  name: 'Szybki nieskończony stół roboczy'
   stats:
   - '&8⇨ &e⚡ &7100000000 J bufora'
   - '&8⇨ &e⚡ &710000000 J na wytworzenie'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Bardziej użyteczna Sokowirówka.'
-  name: '&aSzybka sokowirówka'
+  name: 'Szybka sokowirówka'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Bardziej użyteczny Magiczny stół roboczy.'
-  name: '&aSzybki magiczny stół roboczy'
+  name: 'Szybki magiczny stół roboczy'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Bardziej użyteczny Infuzor danych mobów.'
-  name: '&aSzybki infuzor danych mobów'
+  name: 'Szybki infuzor danych mobów'
   stats:
   - '&8⇨ &e⚡ &7200000 J bufora'
   - '&8⇨ &e⚡ &720000 J na wytworzenie'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Bardziej użyteczna Kruszarka rud.'
-  name: '&aSzybka kruszarka rud'
+  name: 'Szybka kruszarka rud'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Bardziej użyteczna Płuczka rud.'
-  name: '&aSzybka płuczka rud'
+  name: 'Szybka płuczka rud'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Bardziej użyteczna Automatyczna maszyna do płukania.'
-  name: '&aSzybka maszyna do płukania'
+  name: 'Szybka maszyna do płukania'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Bardziej użyteczna Komora ciśnieniowa.'
-  name: '&aSzybka komora ciśnieniowa'
+  name: 'Szybka komora ciśnieniowa'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Bardziej użyteczna Huta.'
-  name: '&aSzybka huta'
+  name: 'Szybka huta'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Bardziej użyteczna Piła stołowa.'
-  name: '&aSzybka piła stołowa'
+  name: 'Szybka piła stołowa'
   stats:
   - '&8⇨ &e⚡ &71024 J Bufor'
   - '&8⇨ &e⚡ &78 J na wytworzenie'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 Starożytne piedestały w 1.'
-  name: '&6Spiętrzony starożytny piedestał'
+  name: 'Spiętrzony starożytny piedestał'
   type:
   - '&7&oSurowiec'
   usage:

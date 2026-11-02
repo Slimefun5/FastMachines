@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7النار التي لا تنطفئ أبدًا.'
-  name: '&4نار أبدية'
+  name: 'نار أبدية'
   type:
   - '&7&oمورد'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7مذبح قديم أكثر نفعًا.'
-  name: '&aمذبح قديم سريع'
+  name: 'مذبح قديم سريع'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7مصهر دروع أكثر نفعًا.'
-  name: '&aمصهر دروع سريع'
+  name: 'مصهر دروع سريع'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7مُسمِّد أكثر نفعًا.'
-  name: '&aمُسمِّد سريع'
+  name: 'مُسمِّد سريع'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7ضاغط أكثر نفعًا.'
-  name: '&aضاغط سريع'
+  name: 'ضاغط سريع'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7نواة الآلة السريعة.'
-  name: '&bنواة سريعة'
+  name: 'نواة سريعة'
   type:
   - '&7&oمورد'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7طاولة صناعة أصلية أكثر نفعًا.'
-  name: '&aطاولة صناعة سريعة'
+  name: 'طاولة صناعة سريعة'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7طاولة صناعة مُحسَّنة أكثر نفعًا.'
-  name: '&aطاولة صناعة مُحسَّنة سريعة'
+  name: 'طاولة صناعة مُحسَّنة سريعة'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7فرن أصلي أكثر نفعًا.'
-  name: '&aفرن سريع'
+  name: 'فرن سريع'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7حجر جلخ أكثر نفعًا.'
-  name: '&aحجر جلخ سريع'
+  name: 'حجر جلخ سريع'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7طاولة عمل لانهائية أكثر نفعًا.'
-  name: '&aطاولة عمل لانهائية سريعة'
+  name: 'طاولة عمل لانهائية سريعة'
   stats:
   - '&8⇨ &e⚡ &7100000000 J مخزن مؤقت'
   - '&8⇨ &e⚡ &710000000 J لكل عملية صنع'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7عصّارة أكثر نفعًا.'
-  name: '&aعصّارة سريعة'
+  name: 'عصّارة سريعة'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7طاولة عمل سحرية أكثر نفعًا.'
-  name: '&aطاولة عمل سحرية سريعة'
+  name: 'طاولة عمل سحرية سريعة'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7حاقن بيانات مخلوقات أكثر نفعًا.'
-  name: '&aحاقن بيانات المخلوقات السريع'
+  name: 'حاقن بيانات المخلوقات السريع'
   stats:
   - '&8⇨ &e⚡ &7200000 J مخزن مؤقت'
   - '&8⇨ &e⚡ &720000 J لكل عملية صنع'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7ساحق خامات أكثر نفعًا.'
-  name: '&aساحق خامات سريع'
+  name: 'ساحق خامات سريع'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7غاسل خامات أكثر نفعًا.'
-  name: '&aغاسل خامات سريع'
+  name: 'غاسل خامات سريع'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7آلة غربلة آلية أكثر نفعًا.'
-  name: '&aآلة غربلة سريعة'
+  name: 'آلة غربلة سريعة'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7حجرة ضغط أكثر نفعًا.'
-  name: '&aحجرة ضغط سريعة'
+  name: 'حجرة ضغط سريعة'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7معمل صهر أكثر نفعًا.'
-  name: '&aمعمل صهر سريع'
+  name: 'معمل صهر سريع'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7منشار طاولة أكثر نفعًا.'
-  name: '&aمنشار طاولة سريع'
+  name: 'منشار طاولة سريع'
   stats:
   - '&8⇨ &e⚡ &71024 J مخزن مؤقت'
   - '&8⇨ &e⚡ &78 J لكل عملية صنع'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 قواعد قديمة في 1.'
-  name: '&6قاعدة قديمة مكدّسة'
+  name: 'قاعدة قديمة مكدّسة'
   type:
   - '&7&oمورد'
   usage:

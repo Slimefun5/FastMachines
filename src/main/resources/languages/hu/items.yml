@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7A tűz, amely soha nem alszik ki.'
-  name: '&4Örök Tűz'
+  name: 'Örök Tűz'
   type:
   - '&7&oNyersanyag'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Egy hasznosabb Ősi Oltár.'
-  name: '&aGyors Ősi Oltár'
+  name: 'Gyors Ősi Oltár'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Egy hasznosabb Páncélkohó.'
-  name: '&aGyors Páncélkohó'
+  name: 'Gyors Páncélkohó'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Egy hasznosabb Komposztáló.'
-  name: '&aGyors Komposztáló'
+  name: 'Gyors Komposztáló'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Egy hasznosabb Tömörítő.'
-  name: '&aGyors Tömörítő'
+  name: 'Gyors Tömörítő'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Egy Gyors Gép magja.'
-  name: '&bGyors Mag'
+  name: 'Gyors Mag'
   type:
   - '&7&oNyersanyag'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Egy hasznosabb vanilla Barkácsasztal.'
-  name: '&aGyors Barkácsasztal'
+  name: 'Gyors Barkácsasztal'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Egy hasznosabb Fejlesztett Barkácsasztal.'
-  name: '&aGyors Fejlesztett Barkácsasztal'
+  name: 'Gyors Fejlesztett Barkácsasztal'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Egy hasznosabb vanilla Olvasztókemence.'
-  name: '&aGyors Olvasztókemence'
+  name: 'Gyors Olvasztókemence'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Egy hasznosabb Darálókő.'
-  name: '&aGyors Darálókő'
+  name: 'Gyors Darálókő'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Egy hasznosabb Végtelen Munkaasztal.'
-  name: '&aGyors Végtelen Munkaasztal'
+  name: 'Gyors Végtelen Munkaasztal'
   stats:
   - '&8⇨ &e⚡ &7100000000 J Puffer'
   - '&8⇨ &e⚡ &710000000 J barkácsolásonként'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Egy hasznosabb Lékészítő.'
-  name: '&aGyors Lékészítő'
+  name: 'Gyors Lékészítő'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Egy hasznosabb Mágikus Munkaasztal.'
-  name: '&aGyors Mágikus Munkaasztal'
+  name: 'Gyors Mágikus Munkaasztal'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Egy hasznosabb Mob Adatbetöltő.'
-  name: '&aGyors Mob Adatbetöltő'
+  name: 'Gyors Mob Adatbetöltő'
   stats:
   - '&8⇨ &e⚡ &7200000 J Puffer'
   - '&8⇨ &e⚡ &720000 J barkácsolásonként'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Egy hasznosabb Érczúzó.'
-  name: '&aGyors Érczúzó'
+  name: 'Gyors Érczúzó'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Egy hasznosabb Ércmosó.'
-  name: '&aGyors Ércmosó'
+  name: 'Gyors Ércmosó'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Egy hasznosabb Automatizált Aranymosó Gép.'
-  name: '&aGyors Aranymosó Gép'
+  name: 'Gyors Aranymosó Gép'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Egy hasznosabb Nyomáskamra.'
-  name: '&aGyors Nyomáskamra'
+  name: 'Gyors Nyomáskamra'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Egy hasznosabb Olvasztómű.'
-  name: '&aGyors Olvasztómű'
+  name: 'Gyors Olvasztómű'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Egy hasznosabb Asztali Fűrész.'
-  name: '&aGyors Asztali Fűrész'
+  name: 'Gyors Asztali Fűrész'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J barkácsolásonként'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 Ősi Talapzat 1-ben.'
-  name: '&6Halmozott Ősi Talapzat'
+  name: 'Halmozott Ősi Talapzat'
   type:
   - '&7&oNyersanyag'
   usage:

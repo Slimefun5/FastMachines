@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Het vuur dat nooit uitgaat.'
-  name: '&4Eeuwig Vuur'
+  name: 'Eeuwig Vuur'
   type:
   - '&7&oGrondstof'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Een nuttiger Oeroud Altaar.'
-  name: '&aSnel Oeroud Altaar'
+  name: 'Snel Oeroud Altaar'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Een nuttigere Harnassmederij.'
-  name: '&aSnelle Harnassmederij'
+  name: 'Snelle Harnassmederij'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Een nuttigere Composteerder.'
-  name: '&aSnelle Composteerder'
+  name: 'Snelle Composteerder'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Een nuttigere Samenperser.'
-  name: '&aSnelle Samenperser'
+  name: 'Snelle Samenperser'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7De kern van een Snelle Machine.'
-  name: '&bSnelle Kern'
+  name: 'Snelle Kern'
   type:
   - '&7&oGrondstof'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Een nuttigere vanilla Werkbank.'
-  name: '&aSnelle Werkbank'
+  name: 'Snelle Werkbank'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Een nuttigere Verbeterde Werkbank.'
-  name: '&aSnelle Verbeterde Werkbank'
+  name: 'Snelle Verbeterde Werkbank'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Een nuttigere vanilla Oven.'
-  name: '&aSnelle Oven'
+  name: 'Snelle Oven'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Een nuttigere Slijpsteen.'
-  name: '&aSnelle Slijpsteen'
+  name: 'Snelle Slijpsteen'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Een nuttigere Oneindigheidswerkbank.'
-  name: '&aSnelle Oneindigheidswerkbank'
+  name: 'Snelle Oneindigheidswerkbank'
   stats:
   - '&8⇨ &e⚡ &7100000000 J Buffer'
   - '&8⇨ &e⚡ &710000000 J per vervaardiging'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Een nuttigere Sapmaker.'
-  name: '&aSnelle Sapmaker'
+  name: 'Snelle Sapmaker'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Een nuttigere Magische Werkbank.'
-  name: '&aSnelle Magische Werkbank'
+  name: 'Snelle Magische Werkbank'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Een nuttigere Mobdata-infuser.'
-  name: '&aSnelle Mobdata-infuser'
+  name: 'Snelle Mobdata-infuser'
   stats:
   - '&8⇨ &e⚡ &7200000 J Buffer'
   - '&8⇨ &e⚡ &720000 J per vervaardiging'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Een nuttigere Ertsvergruizer.'
-  name: '&aSnelle Ertsvergruizer'
+  name: 'Snelle Ertsvergruizer'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Een nuttigere Ertswasser.'
-  name: '&aSnelle Ertswasser'
+  name: 'Snelle Ertswasser'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Een nuttigere Geautomatiseerde Panmachine.'
-  name: '&aSnelle Panmachine'
+  name: 'Snelle Panmachine'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Een nuttigere Drukkamer.'
-  name: '&aSnelle Drukkamer'
+  name: 'Snelle Drukkamer'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Een nuttigere Smelterij.'
-  name: '&aSnelle Smelterij'
+  name: 'Snelle Smelterij'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Een nuttigere Tafelzaag.'
-  name: '&aSnelle Tafelzaag'
+  name: 'Snelle Tafelzaag'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 Oeroude Sokkels in 1.'
-  name: '&6Gestapelde Oeroude Sokkel'
+  name: 'Gestapelde Oeroude Sokkel'
   type:
   - '&7&oGrondstof'
   usage:

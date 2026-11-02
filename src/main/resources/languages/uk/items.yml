@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Вогонь, що ніколи не згасає.'
-  name: '&4Вічний вогонь'
+  name: 'Вічний вогонь'
   type:
   - '&7&oРесурс'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Корисніший стародавній вівтар.'
-  name: '&aШвидкий стародавній вівтар'
+  name: 'Швидкий стародавній вівтар'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Корисніша кузня броні.'
-  name: '&aШвидка кузня броні'
+  name: 'Швидка кузня броні'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Корисніший компостер.'
-  name: '&aШвидкий компостер'
+  name: 'Швидкий компостер'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Корисніший компресор.'
-  name: '&aШвидкий компресор'
+  name: 'Швидкий компресор'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Ядро швидкої машини.'
-  name: '&bШвидке ядро'
+  name: 'Швидке ядро'
   type:
   - '&7&oРесурс'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Корисніший звичайний верстак.'
-  name: '&aШвидкий верстак'
+  name: 'Швидкий верстак'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Корисніший покращений верстак.'
-  name: '&aШвидкий покращений верстак'
+  name: 'Швидкий покращений верстак'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Корисніша звичайна піч.'
-  name: '&aШвидка піч'
+  name: 'Швидка піч'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Корисніший точильний камінь.'
-  name: '&aШвидкий точильний камінь'
+  name: 'Швидкий точильний камінь'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Корисніший нескінченний верстак.'
-  name: '&aШвидкий нескінченний верстак'
+  name: 'Швидкий нескінченний верстак'
   stats:
   - '&8⇨ &e⚡ &7100000000 J буфер'
   - '&8⇨ &e⚡ &710000000 J за крафт'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Корисніша соковижималка.'
-  name: '&aШвидка соковижималка'
+  name: 'Швидка соковижималка'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Корисніший магічний верстак.'
-  name: '&aШвидкий магічний верстак'
+  name: 'Швидкий магічний верстак'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Корисніший інфузор даних мобів.'
-  name: '&aШвидкий інфузор даних мобів'
+  name: 'Швидкий інфузор даних мобів'
   stats:
   - '&8⇨ &e⚡ &7200000 J буфер'
   - '&8⇨ &e⚡ &720000 J за крафт'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Корисніша дробарка руди.'
-  name: '&aШвидка дробарка руди'
+  name: 'Швидка дробарка руди'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Корисніший промивач руди.'
-  name: '&aШвидкий промивач руди'
+  name: 'Швидкий промивач руди'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Корисніша автоматична промивальна машина.'
-  name: '&aШвидка промивальна машина'
+  name: 'Швидка промивальна машина'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Корисніша камера тиску.'
-  name: '&aШвидка камера тиску'
+  name: 'Швидка камера тиску'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Корисніша плавильня.'
-  name: '&aШвидка плавильня'
+  name: 'Швидка плавильня'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Корисніша настільна пилка.'
-  name: '&aШвидка настільна пилка'
+  name: 'Швидка настільна пилка'
   stats:
   - '&8⇨ &e⚡ &71024 J Буфер'
   - '&8⇨ &e⚡ &78 J за крафт'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 стародавні п''єдестали в 1.'
-  name: '&6Складений стародавній п''єдестал'
+  name: 'Складений стародавній п''єдестал'
   type:
   - '&7&oРесурс'
   usage:

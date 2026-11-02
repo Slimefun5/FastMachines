@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7O fogo que nunca se apaga.'
-  name: '&4Fogo Eterno'
+  name: 'Fogo Eterno'
   type:
   - '&7&oRecurso'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Um Altar Antigo mais útil.'
-  name: '&aAltar Antigo Rápido'
+  name: 'Altar Antigo Rápido'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Uma Forja de Armadura mais útil.'
-  name: '&aForja de Armadura Rápida'
+  name: 'Forja de Armadura Rápida'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Um Compostador mais útil.'
-  name: '&aCompostador Rápido'
+  name: 'Compostador Rápido'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Um Compressor mais útil.'
-  name: '&aCompressor Rápido'
+  name: 'Compressor Rápido'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7O núcleo de uma Máquina Rápida.'
-  name: '&bNúcleo Rápido'
+  name: 'Núcleo Rápido'
   type:
   - '&7&oRecurso'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Uma Bancada de Trabalho Vanilla mais útil.'
-  name: '&aBancada de Trabalho Rápida'
+  name: 'Bancada de Trabalho Rápida'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Uma Bancada de Trabalho Aprimorada mais útil.'
-  name: '&aBancada de Trabalho Aprimorada Rápida'
+  name: 'Bancada de Trabalho Aprimorada Rápida'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Uma Fornalha Vanilla mais útil.'
-  name: '&aFornalha Rápida'
+  name: 'Fornalha Rápida'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Uma Pedra de Moer mais útil.'
-  name: '&aPedra de Moer Rápida'
+  name: 'Pedra de Moer Rápida'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Uma Bancada do Infinito mais útil.'
-  name: '&aBancada do Infinito Rápida'
+  name: 'Bancada do Infinito Rápida'
   stats:
   - '&8⇨ &e⚡ &7100000000 J de Reserva'
   - '&8⇨ &e⚡ &710000000 J por fabricação'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Um Espremedor mais útil.'
-  name: '&aEspremedor Rápido'
+  name: 'Espremedor Rápido'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Uma Bancada Mágica mais útil.'
-  name: '&aBancada Mágica Rápida'
+  name: 'Bancada Mágica Rápida'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Um Infusor de Dados de Mob mais útil.'
-  name: '&aInfusor de Dados de Mob Rápido'
+  name: 'Infusor de Dados de Mob Rápido'
   stats:
   - '&8⇨ &e⚡ &7200000 J de Reserva'
   - '&8⇨ &e⚡ &720000 J por fabricação'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Um Triturador de Minério mais útil.'
-  name: '&aTriturador de Minério Rápido'
+  name: 'Triturador de Minério Rápido'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Um Lavador de Minério mais útil.'
-  name: '&aLavador de Minério Rápido'
+  name: 'Lavador de Minério Rápido'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Uma Máquina de Peneirar Automatizada mais útil.'
-  name: '&aMáquina de Peneirar Rápida'
+  name: 'Máquina de Peneirar Rápida'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Uma Câmara de Pressão mais útil.'
-  name: '&aCâmara de Pressão Rápida'
+  name: 'Câmara de Pressão Rápida'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Uma Fundição mais útil.'
-  name: '&aFundição Rápida'
+  name: 'Fundição Rápida'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Uma Serra de Bancada mais útil.'
-  name: '&aSerra de Bancada Rápida'
+  name: 'Serra de Bancada Rápida'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por fabricação'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 Pedestais Antigos em 1.'
-  name: '&6Pedestal Antigo Empilhado'
+  name: 'Pedestal Antigo Empilhado'
   type:
   - '&7&oRecurso'
   usage:

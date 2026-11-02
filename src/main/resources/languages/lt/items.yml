@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Ugnis, kuri niekada neužgęsta.'
-  name: '&4Amžinoji ugnis'
+  name: 'Amžinoji ugnis'
   type:
   - '&7&oIšteklius'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Naudingesnis senovinis altorius.'
-  name: '&aGreitasis senovinis altorius'
+  name: 'Greitasis senovinis altorius'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Naudingesnė šarvų kalvė.'
-  name: '&aGreitoji šarvų kalvė'
+  name: 'Greitoji šarvų kalvė'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Naudingesnis kompostuotojas.'
-  name: '&aGreitasis kompostuotojas'
+  name: 'Greitasis kompostuotojas'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Naudingesnis suspaudiklis.'
-  name: '&aGreitasis suspaudiklis'
+  name: 'Greitasis suspaudiklis'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Greitosios mašinos šerdis.'
-  name: '&bGreitoji šerdis'
+  name: 'Greitoji šerdis'
   type:
   - '&7&oIšteklius'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Naudingesnis standartinis gaminimo stalas.'
-  name: '&aGreitasis gaminimo stalas'
+  name: 'Greitasis gaminimo stalas'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Naudingesnis patobulintas gaminimo stalas.'
-  name: '&aGreitasis patobulintas gaminimo stalas'
+  name: 'Greitasis patobulintas gaminimo stalas'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Naudingesnė standartinė krosnis.'
-  name: '&aGreitoji krosnis'
+  name: 'Greitoji krosnis'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Naudingesnis galandimo akmuo.'
-  name: '&aGreitasis galandimo akmuo'
+  name: 'Greitasis galandimo akmuo'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Naudingesnis begalybės darbastalis.'
-  name: '&aGreitasis begalybės darbastalis'
+  name: 'Greitasis begalybės darbastalis'
   stats:
   - '&8⇨ &e⚡ &7100000000 J buferis'
   - '&8⇨ &e⚡ &710000000 J už gaminimą'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Naudingesnė sulčiaspaudė.'
-  name: '&aGreitoji sulčiaspaudė'
+  name: 'Greitoji sulčiaspaudė'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Naudingesnis magijos darbastalis.'
-  name: '&aGreitasis magijos darbastalis'
+  name: 'Greitasis magijos darbastalis'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Naudingesnis mobų duomenų įsotintuvas.'
-  name: '&aGreitasis mobų duomenų įsotintuvas'
+  name: 'Greitasis mobų duomenų įsotintuvas'
   stats:
   - '&8⇨ &e⚡ &7200000 J buferis'
   - '&8⇨ &e⚡ &720000 J už gaminimą'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Naudingesnis rūdos smulkintuvas.'
-  name: '&aGreitasis rūdos smulkintuvas'
+  name: 'Greitasis rūdos smulkintuvas'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Naudingesnė rūdos plautuvė.'
-  name: '&aGreitoji rūdos plautuvė'
+  name: 'Greitoji rūdos plautuvė'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Naudingesnė automatinė plovimo mašina.'
-  name: '&aGreitoji plovimo mašina'
+  name: 'Greitoji plovimo mašina'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Naudingesnė slėgio kamera.'
-  name: '&aGreitoji slėgio kamera'
+  name: 'Greitoji slėgio kamera'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Naudingesnė lydykla.'
-  name: '&aGreitoji lydykla'
+  name: 'Greitoji lydykla'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Naudingesnis stalinis pjūklas.'
-  name: '&aGreitasis stalinis pjūklas'
+  name: 'Greitasis stalinis pjūklas'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J už gaminimą'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 senoviniai postamentai 1-ame.'
-  name: '&6Sukrautas senovinis postamentas'
+  name: 'Sukrautas senovinis postamentas'
   type:
   - '&7&oIšteklius'
   usage:

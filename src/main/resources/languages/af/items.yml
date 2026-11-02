@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Die vuur wat nooit doodgaan nie.'
-  name: '&4Ewige Vuur'
+  name: 'Ewige Vuur'
   type:
   - '&7&oHulpbron'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7''n Nuttiger Antieke Altaar.'
-  name: '&aVinnige Antieke Altaar'
+  name: 'Vinnige Antieke Altaar'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7''n Nuttiger Wapenrustingsmidse.'
-  name: '&aVinnige Wapenrustingsmidse'
+  name: 'Vinnige Wapenrustingsmidse'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7''n Nuttiger Komposmaker.'
-  name: '&aVinnige Komposmaker'
+  name: 'Vinnige Komposmaker'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7''n Nuttiger Kompressor.'
-  name: '&aVinnige Kompressor'
+  name: 'Vinnige Kompressor'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Die kern van ''n Vinnige Masjien.'
-  name: '&bVinnige Kern'
+  name: 'Vinnige Kern'
   type:
   - '&7&oHulpbron'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7''n Nuttiger standaard Vervaardigingstafel.'
-  name: '&aVinnige Vervaardigingstafel'
+  name: 'Vinnige Vervaardigingstafel'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7''n Nuttiger Verbeterde Vervaardigingstafel.'
-  name: '&aVinnige Verbeterde Vervaardigingstafel'
+  name: 'Vinnige Verbeterde Vervaardigingstafel'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7''n Nuttiger standaard Oond.'
-  name: '&aVinnige Oond'
+  name: 'Vinnige Oond'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7''n Nuttiger Maalklip.'
-  name: '&aVinnige Maalklip'
+  name: 'Vinnige Maalklip'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7''n Nuttiger Oneindigheidswerkbank.'
-  name: '&aVinnige Oneindigheidswerkbank'
+  name: 'Vinnige Oneindigheidswerkbank'
   stats:
   - '&8⇨ &e⚡ &7100000000 J Buffer'
   - '&8⇨ &e⚡ &710000000 J per vervaardiging'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7''n Nuttiger Sapmaker.'
-  name: '&aVinnige Sapmaker'
+  name: 'Vinnige Sapmaker'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7''n Nuttiger Towerwerkbank.'
-  name: '&aVinnige Towerwerkbank'
+  name: 'Vinnige Towerwerkbank'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7''n Nuttiger Mob-data-infuseerder.'
-  name: '&aVinnige Mob-data-infuseerder'
+  name: 'Vinnige Mob-data-infuseerder'
   stats:
   - '&8⇨ &e⚡ &7200000 J Buffer'
   - '&8⇨ &e⚡ &720000 J per vervaardiging'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7''n Nuttiger Ertsvergruiser.'
-  name: '&aVinnige Ertsvergruiser'
+  name: 'Vinnige Ertsvergruiser'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7''n Nuttiger Ertswasser.'
-  name: '&aVinnige Ertswasser'
+  name: 'Vinnige Ertswasser'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7''n Nuttiger Outomatiese Panmasjien.'
-  name: '&aVinnige Panmasjien'
+  name: 'Vinnige Panmasjien'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7''n Nuttiger Drukkamer.'
-  name: '&aVinnige Drukkamer'
+  name: 'Vinnige Drukkamer'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7''n Nuttiger Smeltery.'
-  name: '&aVinnige Smeltery'
+  name: 'Vinnige Smeltery'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7''n Nuttiger Tafelsaag.'
-  name: '&aVinnige Tafelsaag'
+  name: 'Vinnige Tafelsaag'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per vervaardiging'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 Antieke Voetstukke in 1.'
-  name: '&6Gestapelde Antieke Voetstuk'
+  name: 'Gestapelde Antieke Voetstuk'
   type:
   - '&7&oHulpbron'
   usage:

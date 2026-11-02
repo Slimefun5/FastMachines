@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Das Feuer, das nie erlischt.'
-  name: '&4Ewiges Feuer'
+  name: 'Ewiges Feuer'
   type:
   - '&7&oRohstoff'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Ein nützlicherer Antiker Altar.'
-  name: '&aSchneller Antiker Altar'
+  name: 'Schneller Antiker Altar'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Eine nützlichere Rüstungsschmiede.'
-  name: '&aSchnelle Rüstungsschmiede'
+  name: 'Schnelle Rüstungsschmiede'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Ein nützlicherer Komposter.'
-  name: '&aSchneller Komposter'
+  name: 'Schneller Komposter'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Ein nützlicherer Kompressor.'
-  name: '&aSchneller Kompressor'
+  name: 'Schneller Kompressor'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Der Kern einer Schnellen Maschine.'
-  name: '&bSchneller Kern'
+  name: 'Schneller Kern'
   type:
   - '&7&oRohstoff'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Eine nützlichere Vanilla-Werkbank.'
-  name: '&aSchnelle Werkbank'
+  name: 'Schnelle Werkbank'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Eine nützlichere Verbesserte Werkbank.'
-  name: '&aSchnelle Verbesserte Werkbank'
+  name: 'Schnelle Verbesserte Werkbank'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Ein nützlicherer Vanilla-Ofen.'
-  name: '&aSchneller Ofen'
+  name: 'Schneller Ofen'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Ein nützlicherer Mahlstein.'
-  name: '&aSchneller Mahlstein'
+  name: 'Schneller Mahlstein'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Eine nützlichere Unendlichkeitswerkbank.'
-  name: '&aSchnelle Unendlichkeitswerkbank'
+  name: 'Schnelle Unendlichkeitswerkbank'
   stats:
   - '&8⇨ &e⚡ &7100000000 J Puffer'
   - '&8⇨ &e⚡ &710000000 J pro Herstellung'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Ein nützlicherer Entsafter.'
-  name: '&aSchneller Entsafter'
+  name: 'Schneller Entsafter'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Eine nützlichere Magische Werkbank.'
-  name: '&aSchnelle Magische Werkbank'
+  name: 'Schnelle Magische Werkbank'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Ein nützlicherer Mob-Daten-Infusor.'
-  name: '&aSchneller Mob-Daten-Infusor'
+  name: 'Schneller Mob-Daten-Infusor'
   stats:
   - '&8⇨ &e⚡ &7200000 J Puffer'
   - '&8⇨ &e⚡ &720000 J pro Herstellung'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Ein nützlicherer Erzbrecher.'
-  name: '&aSchneller Erzbrecher'
+  name: 'Schneller Erzbrecher'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Eine nützlichere Erzwäsche.'
-  name: '&aSchnelle Erzwäsche'
+  name: 'Schnelle Erzwäsche'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Eine nützlichere Automatische Siebmaschine.'
-  name: '&aSchnelle Siebmaschine'
+  name: 'Schnelle Siebmaschine'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Eine nützlichere Druckkammer.'
-  name: '&aSchnelle Druckkammer'
+  name: 'Schnelle Druckkammer'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Eine nützlichere Schmelzerei.'
-  name: '&aSchnelle Schmelzerei'
+  name: 'Schnelle Schmelzerei'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Eine nützlichere Tischsäge.'
-  name: '&aSchnelle Tischsäge'
+  name: 'Schnelle Tischsäge'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Herstellung'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 Antike Podeste in 1.'
-  name: '&6Gestapeltes Antikes Podest'
+  name: 'Gestapeltes Antikes Podest'
   type:
   - '&7&oRohstoff'
   usage:

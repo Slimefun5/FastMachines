@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7آتشی که هرگز خاموش نمی‌شود.'
-  name: '&4آتش جاودان'
+  name: 'آتش جاودان'
   type:
   - '&7&oمنبع'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7یک محراب باستانی کاربردی‌تر.'
-  name: '&aمحراب باستانی سریع'
+  name: 'محراب باستانی سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7یک آهنگری زره کاربردی‌تر.'
-  name: '&aآهنگری زره سریع'
+  name: 'آهنگری زره سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7یک کمپوست‌ساز کاربردی‌تر.'
-  name: '&aکمپوست‌ساز سریع'
+  name: 'کمپوست‌ساز سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7یک فشرده‌ساز کاربردی‌تر.'
-  name: '&aفشرده‌ساز سریع'
+  name: 'فشرده‌ساز سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7هستهٔ یک ماشین سریع.'
-  name: '&bهسته سریع'
+  name: 'هسته سریع'
   type:
   - '&7&oمنبع'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7یک میز ساخت اصلی کاربردی‌تر.'
-  name: '&aمیز ساخت سریع'
+  name: 'میز ساخت سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7یک میز ساخت بهبودیافتهٔ کاربردی‌تر.'
-  name: '&aمیز ساخت بهبودیافتهٔ سریع'
+  name: 'میز ساخت بهبودیافتهٔ سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7یک کوره اصلی کاربردی‌تر.'
-  name: '&aکوره سریع'
+  name: 'کوره سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7یک سنگ آسیاب کاربردی‌تر.'
-  name: '&aسنگ آسیاب سریع'
+  name: 'سنگ آسیاب سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7یک میزکار بی‌نهایت کاربردی‌تر.'
-  name: '&aمیزکار بی‌نهایت سریع'
+  name: 'میزکار بی‌نهایت سریع'
   stats:
   - '&8⇨ &e⚡ &7100000000 J بافر'
   - '&8⇨ &e⚡ &710000000 J در هر ساخت'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7یک آبمیوه‌گیر کاربردی‌تر.'
-  name: '&aآبمیوه‌گیر سریع'
+  name: 'آبمیوه‌گیر سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7یک میزکار جادو کاربردی‌تر.'
-  name: '&aمیزکار جادو سریع'
+  name: 'میزکار جادو سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7یک تزریق‌کنندهٔ دادهٔ ماب کاربردی‌تر.'
-  name: '&aتزریق‌کنندهٔ دادهٔ ماب سریع'
+  name: 'تزریق‌کنندهٔ دادهٔ ماب سریع'
   stats:
   - '&8⇨ &e⚡ &7200000 J بافر'
   - '&8⇨ &e⚡ &720000 J در هر ساخت'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7یک خردکن سنگ معدن کاربردی‌تر.'
-  name: '&aخردکن سنگ معدن سریع'
+  name: 'خردکن سنگ معدن سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7یک شوینده سنگ معدن کاربردی‌تر.'
-  name: '&aشوینده سنگ معدن سریع'
+  name: 'شوینده سنگ معدن سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7یک ماشین ماسه‌شویی خودکار کاربردی‌تر.'
-  name: '&aماشین ماسه‌شویی سریع'
+  name: 'ماشین ماسه‌شویی سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7یک محفظه فشار کاربردی‌تر.'
-  name: '&aمحفظه فشار سریع'
+  name: 'محفظه فشار سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7یک ذوب‌خانه کاربردی‌تر.'
-  name: '&aذوب‌خانه سریع'
+  name: 'ذوب‌خانه سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7یک ارهٔ میزی کاربردی‌تر.'
-  name: '&aارهٔ میزی سریع'
+  name: 'ارهٔ میزی سریع'
   stats:
   - '&8⇨ &e⚡ &71024 J بافر'
   - '&8⇨ &e⚡ &78 J در هر ساخت'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 پایهٔ باستانی در 1.'
-  name: '&6پایهٔ باستانی انباشته'
+  name: 'پایهٔ باستانی انباشته'
   type:
   - '&7&oمنبع'
   usage:

@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Api yang tidak pernah padam.'
-  name: '&4Api Abadi'
+  name: 'Api Abadi'
   type:
   - '&7&oSumber'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Altar Purba yang lebih berguna.'
-  name: '&aAltar Purba Pantas'
+  name: 'Altar Purba Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Penempa Zirah yang lebih berguna.'
-  name: '&aPenempa Zirah Pantas'
+  name: 'Penempa Zirah Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Pengkompos yang lebih berguna.'
-  name: '&aPengkompos Pantas'
+  name: 'Pengkompos Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Pemampat yang lebih berguna.'
-  name: '&aPemampat Pantas'
+  name: 'Pemampat Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Teras bagi sebuah Mesin Pantas.'
-  name: '&bTeras Pantas'
+  name: 'Teras Pantas'
   type:
   - '&7&oSumber'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Meja Pembuatan asli yang lebih berguna.'
-  name: '&aMeja Pembuatan Pantas'
+  name: 'Meja Pembuatan Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Meja Pembuatan Dipertingkat yang lebih berguna.'
-  name: '&aMeja Pembuatan Dipertingkat Pantas'
+  name: 'Meja Pembuatan Dipertingkat Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Relau asli yang lebih berguna.'
-  name: '&aRelau Pantas'
+  name: 'Relau Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Batu Pengisar yang lebih berguna.'
-  name: '&aBatu Pengisar Pantas'
+  name: 'Batu Pengisar Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Meja Kerja Infiniti yang lebih berguna.'
-  name: '&aMeja Kerja Infiniti Pantas'
+  name: 'Meja Kerja Infiniti Pantas'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 100000000 J'
   - '&8⇨ &e⚡ &710000000 J setiap buatan'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Pemerah Jus yang lebih berguna.'
-  name: '&aPemerah Jus Pantas'
+  name: 'Pemerah Jus Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Meja Kerja Sihir yang lebih berguna.'
-  name: '&aMeja Kerja Sihir Pantas'
+  name: 'Meja Kerja Sihir Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Penerap Data Mob yang lebih berguna.'
-  name: '&aPenerap Data Mob Pantas'
+  name: 'Penerap Data Mob Pantas'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 200000 J'
   - '&8⇨ &e⚡ &720000 J setiap buatan'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Penghancur Bijih yang lebih berguna.'
-  name: '&aPenghancur Bijih Pantas'
+  name: 'Penghancur Bijih Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Pencuci Bijih yang lebih berguna.'
-  name: '&aPencuci Bijih Pantas'
+  name: 'Pencuci Bijih Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Mesin Pendulang Automatik yang lebih berguna.'
-  name: '&aMesin Pendulang Pantas'
+  name: 'Mesin Pendulang Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Ruang Tekanan yang lebih berguna.'
-  name: '&aRuang Tekanan Pantas'
+  name: 'Ruang Tekanan Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Peleburan yang lebih berguna.'
-  name: '&aPeleburan Pantas'
+  name: 'Peleburan Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Gergaji Meja yang lebih berguna.'
-  name: '&aGergaji Meja Pantas'
+  name: 'Gergaji Meja Pantas'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap buatan'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 Alas Purba dalam 1.'
-  name: '&6Alas Purba Bertindan'
+  name: 'Alas Purba Bertindan'
   type:
   - '&7&oSumber'
   usage:

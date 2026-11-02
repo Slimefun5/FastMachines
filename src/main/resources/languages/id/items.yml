@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Api yang tidak pernah padam.'
-  name: '&4Api Abadi'
+  name: 'Api Abadi'
   type:
   - '&7&oSumber Daya'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Altar Kuno yang lebih berguna.'
-  name: '&aAltar Kuno Cepat'
+  name: 'Altar Kuno Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Tempa Zirah yang lebih berguna.'
-  name: '&aTempa Zirah Cepat'
+  name: 'Tempa Zirah Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Pengompos yang lebih berguna.'
-  name: '&aPengompos Cepat'
+  name: 'Pengompos Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Pemampat yang lebih berguna.'
-  name: '&aPemampat Cepat'
+  name: 'Pemampat Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Inti dari sebuah Mesin Cepat.'
-  name: '&bInti Cepat'
+  name: 'Inti Cepat'
   type:
   - '&7&oSumber Daya'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Meja Kerajinan vanilla yang lebih berguna.'
-  name: '&aMeja Kerajinan Cepat'
+  name: 'Meja Kerajinan Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Meja Kerajinan Tingkat Lanjut yang lebih berguna.'
-  name: '&aMeja Kerajinan Tingkat Lanjut Cepat'
+  name: 'Meja Kerajinan Tingkat Lanjut Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Tungku vanilla yang lebih berguna.'
-  name: '&aTungku Cepat'
+  name: 'Tungku Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Batu Gerinda yang lebih berguna.'
-  name: '&aBatu Gerinda Cepat'
+  name: 'Batu Gerinda Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Meja Kerja Tak Terbatas yang lebih berguna.'
-  name: '&aMeja Kerja Tak Terbatas Cepat'
+  name: 'Meja Kerja Tak Terbatas Cepat'
   stats:
   - '&8⇨ &e⚡ &7Penyangga 100000000 J'
   - '&8⇨ &e⚡ &710000000 J per pembuatan'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Pembuat Jus yang lebih berguna.'
-  name: '&aPembuat Jus Cepat'
+  name: 'Pembuat Jus Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Meja Kerja Sihir yang lebih berguna.'
-  name: '&aMeja Kerja Sihir Cepat'
+  name: 'Meja Kerja Sihir Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Penyuntik Data Mob yang lebih berguna.'
-  name: '&aPenyuntik Data Mob Cepat'
+  name: 'Penyuntik Data Mob Cepat'
   stats:
   - '&8⇨ &e⚡ &7Penyangga 200000 J'
   - '&8⇨ &e⚡ &720000 J per pembuatan'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Penghancur Bijih yang lebih berguna.'
-  name: '&aPenghancur Bijih Cepat'
+  name: 'Penghancur Bijih Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Pencuci Bijih yang lebih berguna.'
-  name: '&aPencuci Bijih Cepat'
+  name: 'Pencuci Bijih Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Mesin Pendulangan Otomatis yang lebih berguna.'
-  name: '&aMesin Pendulangan Cepat'
+  name: 'Mesin Pendulangan Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Ruang Tekanan yang lebih berguna.'
-  name: '&aRuang Tekanan Cepat'
+  name: 'Ruang Tekanan Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Peleburan yang lebih berguna.'
-  name: '&aPeleburan Cepat'
+  name: 'Peleburan Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Gergaji Meja yang lebih berguna.'
-  name: '&aGergaji Meja Cepat'
+  name: 'Gergaji Meja Cepat'
   stats:
   - '&8⇨ &e⚡ &71024 J Penyangga'
   - '&8⇨ &e⚡ &78 J per pembuatan'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 Alas Kuno dalam 1.'
-  name: '&6Alas Kuno Bertumpuk'
+  name: 'Alas Kuno Bertumpuk'
   type:
   - '&7&oSumber Daya'
   usage:

@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7האש שלעולם אינה כבה.'
-  name: '&4אש נצחית'
+  name: 'אש נצחית'
   type:
   - '&7&oמשאב'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7מזבח עתיק שימושי יותר.'
-  name: '&aמזבח עתיק מהיר'
+  name: 'מזבח עתיק מהיר'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7מפחת שריון שימושית יותר.'
-  name: '&aמפחת שריון מהירה'
+  name: 'מפחת שריון מהירה'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7מכונת קומפוסט שימושית יותר.'
-  name: '&aמכונת קומפוסט מהירה'
+  name: 'מכונת קומפוסט מהירה'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7מכבש שימושי יותר.'
-  name: '&aמכבש מהיר'
+  name: 'מכבש מהיר'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7הליבה של מכונה מהירה.'
-  name: '&bליבה מהירה'
+  name: 'ליבה מהירה'
   type:
   - '&7&oמשאב'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7שולחן יצירה מקורי שימושי יותר.'
-  name: '&aשולחן יצירה מהיר'
+  name: 'שולחן יצירה מהיר'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7שולחן יצירה משופר שימושי יותר.'
-  name: '&aשולחן יצירה משופר מהיר'
+  name: 'שולחן יצירה משופר מהיר'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7כבשן מקורי שימושי יותר.'
-  name: '&aכבשן מהיר'
+  name: 'כבשן מהיר'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7אבן השחזה שימושית יותר.'
-  name: '&aאבן השחזה מהירה'
+  name: 'אבן השחזה מהירה'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7שולחן עבודה אינסופי שימושי יותר.'
-  name: '&aשולחן עבודה אינסופי מהיר'
+  name: 'שולחן עבודה אינסופי מהיר'
   stats:
   - '&8⇨ &e⚡ &7מאגר 100000000 J'
   - '&8⇨ &e⚡ &710000000 J ליצירה'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7מסחטה שימושית יותר.'
-  name: '&aמסחטה מהירה'
+  name: 'מסחטה מהירה'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7שולחן עבודה קסום שימושי יותר.'
-  name: '&aשולחן עבודה קסום מהיר'
+  name: 'שולחן עבודה קסום מהיר'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7מחדיר נתוני יצורים שימושי יותר.'
-  name: '&aמחדיר נתוני יצורים מהיר'
+  name: 'מחדיר נתוני יצורים מהיר'
   stats:
   - '&8⇨ &e⚡ &7מאגר 200000 J'
   - '&8⇨ &e⚡ &720000 J ליצירה'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7מרסק עפרות שימושי יותר.'
-  name: '&aמרסק עפרות מהיר'
+  name: 'מרסק עפרות מהיר'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7שוטף עפרות שימושי יותר.'
-  name: '&aשוטף עפרות מהיר'
+  name: 'שוטף עפרות מהיר'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7מכונת ניפוי אוטומטית שימושית יותר.'
-  name: '&aמכונת ניפוי מהירה'
+  name: 'מכונת ניפוי מהירה'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7חדר לחץ שימושי יותר.'
-  name: '&aחדר לחץ מהיר'
+  name: 'חדר לחץ מהיר'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7בית התכה שימושי יותר.'
-  name: '&aבית התכה מהיר'
+  name: 'בית התכה מהיר'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7מסור שולחן שימושי יותר.'
-  name: '&aמסור שולחן מהיר'
+  name: 'מסור שולחן מהיר'
   stats:
   - '&8⇨ &e⚡ &71024 J מאגר'
   - '&8⇨ &e⚡ &78 J ליצירה'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 מעמדים עתיקים ב-1.'
-  name: '&6מעמד עתיק מוערם'
+  name: 'מעמד עתיק מוערם'
   type:
   - '&7&oמשאב'
   usage:

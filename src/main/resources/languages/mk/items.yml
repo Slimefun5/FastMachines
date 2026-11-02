@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Огнот што никогаш не гасне.'
-  name: '&4Вечен оган'
+  name: 'Вечен оган'
   type:
   - '&7&oРесурс'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Покорисен древен олтар.'
-  name: '&aБрз древен олтар'
+  name: 'Брз древен олтар'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Покорисна ковачница за оклопи.'
-  name: '&aБрза ковачница за оклопи'
+  name: 'Брза ковачница за оклопи'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Покорисен компостер.'
-  name: '&aБрз компостер'
+  name: 'Брз компостер'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Покорисен компресор.'
-  name: '&aБрз компресор'
+  name: 'Брз компресор'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Јадрото на брза машина.'
-  name: '&bБрзо јадро'
+  name: 'Брзо јадро'
   type:
   - '&7&oРесурс'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Покорисна стандардна работна маса.'
-  name: '&aБрза работна маса'
+  name: 'Брза работна маса'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Покорисна подобрена работна маса.'
-  name: '&aБрза подобрена работна маса'
+  name: 'Брза подобрена работна маса'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Покорисна стандардна печка.'
-  name: '&aБрза печка'
+  name: 'Брза печка'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Покорисен камен за мелење.'
-  name: '&aБрз камен за мелење'
+  name: 'Брз камен за мелење'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Покорисна бесконечна работна маса.'
-  name: '&aБрза бесконечна работна маса'
+  name: 'Брза бесконечна работна маса'
   stats:
   - '&8⇨ &e⚡ &7100000000 J бафер'
   - '&8⇨ &e⚡ &710000000 J по изработка'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Покорисен соковник.'
-  name: '&aБрз соковник'
+  name: 'Брз соковник'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Покорисна магична работна маса.'
-  name: '&aБрза магична работна маса'
+  name: 'Брза магична работна маса'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Покорисен влевач на податоци за ѕверови.'
-  name: '&aБрз влевач на податоци за ѕверови'
+  name: 'Брз влевач на податоци за ѕверови'
   stats:
   - '&8⇨ &e⚡ &7200000 J бафер'
   - '&8⇨ &e⚡ &720000 J по изработка'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Покорисна дробилка за руда.'
-  name: '&aБрза дробилка за руда'
+  name: 'Брза дробилка за руда'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Покорисна перачка за руда.'
-  name: '&aБрза перачка за руда'
+  name: 'Брза перачка за руда'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Покорисна автоматска машина за испирање.'
-  name: '&aБрза машина за испирање'
+  name: 'Брза машина за испирање'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Покорисна комора за притисок.'
-  name: '&aБрза комора за притисок'
+  name: 'Брза комора за притисок'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Покорисна топилница.'
-  name: '&aБрза топилница'
+  name: 'Брза топилница'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Покорисна пила на маса.'
-  name: '&aБрза пила на маса'
+  name: 'Брза пила на маса'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по изработка'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 древни постаменти во 1.'
-  name: '&6Натрупан древен постамент'
+  name: 'Натрупан древен постамент'
   type:
   - '&7&oРесурс'
   usage:

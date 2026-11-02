@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Oheň, ktorý nikdy nezhasne.'
-  name: '&4Večný oheň'
+  name: 'Večný oheň'
   type:
   - '&7&oSurovina'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Užitočnejší staroveký oltár.'
-  name: '&aRýchly staroveký oltár'
+  name: 'Rýchly staroveký oltár'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Užitočnejšia vyhňa na brnenie.'
-  name: '&aRýchla vyhňa na brnenie'
+  name: 'Rýchla vyhňa na brnenie'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Užitočnejší kompostér.'
-  name: '&aRýchly kompostér'
+  name: 'Rýchly kompostér'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Užitočnejší lis.'
-  name: '&aRýchly lis'
+  name: 'Rýchly lis'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Jadro rýchleho stroja.'
-  name: '&bRýchle jadro'
+  name: 'Rýchle jadro'
   type:
   - '&7&oSurovina'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Užitočnejší vanilla pracovný stôl.'
-  name: '&aRýchly pracovný stôl'
+  name: 'Rýchly pracovný stôl'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Užitočnejší vylepšený pracovný stôl.'
-  name: '&aRýchly vylepšený pracovný stôl'
+  name: 'Rýchly vylepšený pracovný stôl'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Užitočnejšia vanilla pec.'
-  name: '&aRýchla pec'
+  name: 'Rýchla pec'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Užitočnejší brúsny kameň.'
-  name: '&aRýchly brúsny kameň'
+  name: 'Rýchly brúsny kameň'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Užitočnejší nekonečný pracovný stôl.'
-  name: '&aRýchly nekonečný pracovný stôl'
+  name: 'Rýchly nekonečný pracovný stôl'
   stats:
   - '&8⇨ &e⚡ &7100000000 J zásobník'
   - '&8⇨ &e⚡ &710000000 J na výrobu'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Užitočnejší odšťavovač.'
-  name: '&aRýchly odšťavovač'
+  name: 'Rýchly odšťavovač'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Užitočnejší magický pracovný stôl.'
-  name: '&aRýchly magický pracovný stôl'
+  name: 'Rýchly magický pracovný stôl'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Užitočnejší vnášač dát príšer.'
-  name: '&aRýchly vnášač dát príšer'
+  name: 'Rýchly vnášač dát príšer'
   stats:
   - '&8⇨ &e⚡ &7200000 J zásobník'
   - '&8⇨ &e⚡ &720000 J na výrobu'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Užitočnejší drvič rúd.'
-  name: '&aRýchly drvič rúd'
+  name: 'Rýchly drvič rúd'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Užitočnejšia práčka rúd.'
-  name: '&aRýchla práčka rúd'
+  name: 'Rýchla práčka rúd'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Užitočnejší automatický ryžovací stroj.'
-  name: '&aRýchly ryžovací stroj'
+  name: 'Rýchly ryžovací stroj'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Užitočnejšia tlaková komora.'
-  name: '&aRýchla tlaková komora'
+  name: 'Rýchla tlaková komora'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Užitočnejšia taviareň.'
-  name: '&aRýchla taviareň'
+  name: 'Rýchla taviareň'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Užitočnejšia stolová píla.'
-  name: '&aRýchla stolová píla'
+  name: 'Rýchla stolová píla'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J na výrobu'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 staroveké podstavce v 1.'
-  name: '&6Naskladaný staroveký podstavec'
+  name: 'Naskladaný staroveký podstavec'
   type:
   - '&7&oSurovina'
   usage:

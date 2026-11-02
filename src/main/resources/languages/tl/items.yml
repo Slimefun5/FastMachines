@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Ang apoy na hindi namamatay.'
-  name: '&4Walang Hanggang Apoy'
+  name: 'Walang Hanggang Apoy'
   type:
   - '&7&oRekurso'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Mas kapaki-pakinabang na Sinaunang Altar.'
-  name: '&aMabilis na Sinaunang Altar'
+  name: 'Mabilis na Sinaunang Altar'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Mas kapaki-pakinabang na Pandayan ng Baluti.'
-  name: '&aMabilis na Pandayan ng Baluti'
+  name: 'Mabilis na Pandayan ng Baluti'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Mas kapaki-pakinabang na Gawaan ng Pataba.'
-  name: '&aMabilis na Gawaan ng Pataba'
+  name: 'Mabilis na Gawaan ng Pataba'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Mas kapaki-pakinabang na Siksikan.'
-  name: '&aMabilis na Siksikan'
+  name: 'Mabilis na Siksikan'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Ang ubod ng Mabilis na Makina.'
-  name: '&bMabilis na Ubod'
+  name: 'Mabilis na Ubod'
   type:
   - '&7&oRekurso'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Mas kapaki-pakinabang na orihinal na Mesa ng Paglikha.'
-  name: '&aMabilis na Mesa ng Paglikha'
+  name: 'Mabilis na Mesa ng Paglikha'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Mas kapaki-pakinabang na Pinahusay na Mesa ng Paglikha.'
-  name: '&aMabilis na Pinahusay na Mesa ng Paglikha'
+  name: 'Mabilis na Pinahusay na Mesa ng Paglikha'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Mas kapaki-pakinabang na orihinal na Hurno.'
-  name: '&aMabilis na Hurno'
+  name: 'Mabilis na Hurno'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Mas kapaki-pakinabang na Batong Gilingan.'
-  name: '&aMabilis na Batong Gilingan'
+  name: 'Mabilis na Batong Gilingan'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Mas kapaki-pakinabang na Gawaan ng Walang Hanggan.'
-  name: '&aMabilis na Gawaan ng Walang Hanggan'
+  name: 'Mabilis na Gawaan ng Walang Hanggan'
   stats:
   - '&8⇨ &e⚡ &7100000000 J Imbak'
   - '&8⇨ &e⚡ &710000000 J bawat likha'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Mas kapaki-pakinabang na Katasan.'
-  name: '&aMabilis na Katasan'
+  name: 'Mabilis na Katasan'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Mas kapaki-pakinabang na Gawaan ng Mahika.'
-  name: '&aMabilis na Gawaan ng Mahika'
+  name: 'Mabilis na Gawaan ng Mahika'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Mas kapaki-pakinabang na Pansalin ng Datos ng Nilalang.'
-  name: '&aMabilis na Pansalin ng Datos ng Nilalang'
+  name: 'Mabilis na Pansalin ng Datos ng Nilalang'
   stats:
   - '&8⇨ &e⚡ &7200000 J Imbak'
   - '&8⇨ &e⚡ &720000 J bawat likha'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Mas kapaki-pakinabang na Durugan ng Mineral.'
-  name: '&aMabilis na Durugan ng Mineral'
+  name: 'Mabilis na Durugan ng Mineral'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Mas kapaki-pakinabang na Hugasan ng Mineral.'
-  name: '&aMabilis na Hugasan ng Mineral'
+  name: 'Mabilis na Hugasan ng Mineral'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Mas kapaki-pakinabang na Awtomatikong Makinang Pang-ilig.'
-  name: '&aMabilis na Makinang Pang-ilig'
+  name: 'Mabilis na Makinang Pang-ilig'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Mas kapaki-pakinabang na Silid ng Presyon.'
-  name: '&aMabilis na Silid ng Presyon'
+  name: 'Mabilis na Silid ng Presyon'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Mas kapaki-pakinabang na Tunawan.'
-  name: '&aMabilis na Tunawan'
+  name: 'Mabilis na Tunawan'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Mas kapaki-pakinabang na Lagariang Mesa.'
-  name: '&aMabilis na Lagariang Mesa'
+  name: 'Mabilis na Lagariang Mesa'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat likha'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 Sinaunang Pedestal sa 1.'
-  name: '&6Nakasalansang Sinaunang Pedestal'
+  name: 'Nakasalansang Sinaunang Pedestal'
   type:
   - '&7&oRekurso'
   usage:

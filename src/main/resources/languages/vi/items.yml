@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Ngọn lửa không bao giờ tắt.'
-  name: '&4Lửa Vĩnh cửu'
+  name: 'Lửa Vĩnh cửu'
   type:
   - '&7&oTài Nguyên'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Một Bàn thờ Cổ đại hữu ích hơn.'
-  name: '&aBàn thờ Cổ đại Nhanh'
+  name: 'Bàn thờ Cổ đại Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Một Lò rèn Giáp hữu ích hơn.'
-  name: '&aLò rèn Giáp Nhanh'
+  name: 'Lò rèn Giáp Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Một Máy ủ phân hữu ích hơn.'
-  name: '&aMáy ủ phân Nhanh'
+  name: 'Máy ủ phân Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Một Máy nén hữu ích hơn.'
-  name: '&aMáy nén Nhanh'
+  name: 'Máy nén Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Lõi của một Máy Nhanh.'
-  name: '&bLõi Nhanh'
+  name: 'Lõi Nhanh'
   type:
   - '&7&oTài Nguyên'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Một Bàn chế tạo Nguyên bản hữu ích hơn.'
-  name: '&aBàn chế tạo Nhanh'
+  name: 'Bàn chế tạo Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Một Bàn chế tạo Cường hóa hữu ích hơn.'
-  name: '&aBàn chế tạo Cường hóa Nhanh'
+  name: 'Bàn chế tạo Cường hóa Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Một Lò nung Nguyên bản hữu ích hơn.'
-  name: '&aLò nung Nhanh'
+  name: 'Lò nung Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Một Đá mài hữu ích hơn.'
-  name: '&aĐá mài Nhanh'
+  name: 'Đá mài Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Một Bàn chế tạo Vô cực hữu ích hơn.'
-  name: '&aBàn chế tạo Vô cực Nhanh'
+  name: 'Bàn chế tạo Vô cực Nhanh'
   stats:
   - '&8⇨ &e⚡ &7100000000 J Bộ đệm'
   - '&8⇨ &e⚡ &710000000 J mỗi lần chế tạo'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Một Máy ép hữu ích hơn.'
-  name: '&aMáy ép Nhanh'
+  name: 'Máy ép Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Một Bàn chế tạo Ma thuật hữu ích hơn.'
-  name: '&aBàn chế tạo Ma thuật Nhanh'
+  name: 'Bàn chế tạo Ma thuật Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Một Máy Truyền Dữ liệu Sinh vật hữu ích hơn.'
-  name: '&aMáy Truyền Dữ liệu Sinh vật Nhanh'
+  name: 'Máy Truyền Dữ liệu Sinh vật Nhanh'
   stats:
   - '&8⇨ &e⚡ &7200000 J Bộ đệm'
   - '&8⇨ &e⚡ &720000 J mỗi lần chế tạo'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Một Máy nghiền Quặng hữu ích hơn.'
-  name: '&aMáy nghiền Quặng Nhanh'
+  name: 'Máy nghiền Quặng Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Một Máy rửa Quặng hữu ích hơn.'
-  name: '&aMáy rửa Quặng Nhanh'
+  name: 'Máy rửa Quặng Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Một Máy sàng Tự động hữu ích hơn.'
-  name: '&aMáy sàng Nhanh'
+  name: 'Máy sàng Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Một Buồng Áp suất hữu ích hơn.'
-  name: '&aBuồng Áp suất Nhanh'
+  name: 'Buồng Áp suất Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Một Lò luyện kim hữu ích hơn.'
-  name: '&aLò luyện kim Nhanh'
+  name: 'Lò luyện kim Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Một Máy cưa Bàn hữu ích hơn.'
-  name: '&aMáy cưa Bàn Nhanh'
+  name: 'Máy cưa Bàn Nhanh'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi lần chế tạo'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 Bệ Cổ đại trong 1.'
-  name: '&6Bệ Cổ đại Xếp chồng'
+  name: 'Bệ Cổ đại Xếp chồng'
   type:
   - '&7&oTài Nguyên'
   usage:

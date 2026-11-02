@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Агонь, які ніколі не згасае.'
-  name: '&4Вечны агонь'
+  name: 'Вечны агонь'
   type:
   - '&7&oРэсурс'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Больш карысны старажытны алтар.'
-  name: '&aХуткі старажытны алтар'
+  name: 'Хуткі старажытны алтар'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7Больш карысная кузня брані.'
-  name: '&aХуткая кузня брані'
+  name: 'Хуткая кузня брані'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7Больш карысны кампостар.'
-  name: '&aХуткі кампостар'
+  name: 'Хуткі кампостар'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7Больш карысны кампрэсар.'
-  name: '&aХуткі кампрэсар'
+  name: 'Хуткі кампрэсар'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Ядро хуткай машыны.'
-  name: '&bХуткае ядро'
+  name: 'Хуткае ядро'
   type:
   - '&7&oРэсурс'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Больш карысны стандартны варштат.'
-  name: '&aХуткі варштат'
+  name: 'Хуткі варштат'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Больш карысны палепшаны варштат.'
-  name: '&aХуткі палепшаны варштат'
+  name: 'Хуткі палепшаны варштат'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7Больш карысная стандартная печ.'
-  name: '&aХуткая печ'
+  name: 'Хуткая печ'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7Больш карысныя жорны.'
-  name: '&aХуткія жорны'
+  name: 'Хуткія жорны'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7Больш карысны бясконцы варштат.'
-  name: '&aХуткі бясконцы варштат'
+  name: 'Хуткі бясконцы варштат'
   stats:
   - '&8⇨ &e⚡ &7100000000 J буфер'
   - '&8⇨ &e⚡ &710000000 J за выраб'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7Больш карысная сокавыціскалка.'
-  name: '&aХуткая сокавыціскалка'
+  name: 'Хуткая сокавыціскалка'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7Больш карысны магічны варштат.'
-  name: '&aХуткі магічны варштат'
+  name: 'Хуткі магічны варштат'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7Больш карысны інфузар даных мобаў.'
-  name: '&aХуткі інфузар даных мобаў'
+  name: 'Хуткі інфузар даных мобаў'
   stats:
   - '&8⇨ &e⚡ &7200000 J буфер'
   - '&8⇨ &e⚡ &720000 J за выраб'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7Больш карысная драбілка руды.'
-  name: '&aХуткая драбілка руды'
+  name: 'Хуткая драбілка руды'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7Больш карысная мыйка руды.'
-  name: '&aХуткая мыйка руды'
+  name: 'Хуткая мыйка руды'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7Больш карысная аўтаматычная прамывальная машына.'
-  name: '&aХуткая прамывальная машына'
+  name: 'Хуткая прамывальная машына'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Больш карысная камера ціску.'
-  name: '&aХуткая камера ціску'
+  name: 'Хуткая камера ціску'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Больш карысная плавільня.'
-  name: '&aХуткая плавільня'
+  name: 'Хуткая плавільня'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7Больш карысная цыркулярная піла.'
-  name: '&aХуткая цыркулярная піла'
+  name: 'Хуткая цыркулярная піла'
   stats:
   - '&8⇨ &e⚡ &71024 J буфер'
   - '&8⇨ &e⚡ &78 J за выраб'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 старажытныя пастаменты ў 1.'
-  name: '&6Складзены старажытны пастамент'
+  name: 'Складзены старажытны пастамент'
   type:
   - '&7&oРэсурс'
   usage:

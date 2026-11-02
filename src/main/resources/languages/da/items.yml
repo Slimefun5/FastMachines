@@ -1,13 +1,13 @@
 FM_ETERNAL_FIRE:
   description:
   - '&7Ilden, der aldrig går ud.'
-  name: '&4Evig ild'
+  name: 'Evig ild'
   type:
   - '&7&oRessource'
 FM_FAST_ANCIENT_ALTAR:
   description:
   - '&7Et mere nyttigt ældgammelt alter.'
-  name: '&aHurtigt ældgammelt alter'
+  name: 'Hurtigt ældgammelt alter'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -18,7 +18,7 @@ FM_FAST_ANCIENT_ALTAR:
 FM_FAST_ARMOR_FORGE:
   description:
   - '&7En mere nyttig rustningssmedje.'
-  name: '&aHurtig rustningssmedje'
+  name: 'Hurtig rustningssmedje'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -29,7 +29,7 @@ FM_FAST_ARMOR_FORGE:
 FM_FAST_COMPOSTER:
   description:
   - '&7En mere nyttig kompostbeholder.'
-  name: '&aHurtig kompostbeholder'
+  name: 'Hurtig kompostbeholder'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -40,7 +40,7 @@ FM_FAST_COMPOSTER:
 FM_FAST_COMPRESSOR:
   description:
   - '&7En mere nyttig kompressor.'
-  name: '&aHurtig kompressor'
+  name: 'Hurtig kompressor'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -51,13 +51,13 @@ FM_FAST_COMPRESSOR:
 FM_FAST_CORE:
   description:
   - '&7Kernen i en hurtig maskine.'
-  name: '&bHurtig kerne'
+  name: 'Hurtig kerne'
   type:
   - '&7&oRessource'
 FM_FAST_CRAFTING_TABLE:
   description:
   - '&7Et mere nyttigt vanilla-arbejdsbord.'
-  name: '&aHurtigt arbejdsbord'
+  name: 'Hurtigt arbejdsbord'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -68,7 +68,7 @@ FM_FAST_CRAFTING_TABLE:
 FM_FAST_ENHANCED_CRAFTING_TABLE:
   description:
   - '&7Et mere nyttigt forbedret arbejdsbord.'
-  name: '&aHurtigt forbedret arbejdsbord'
+  name: 'Hurtigt forbedret arbejdsbord'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -79,7 +79,7 @@ FM_FAST_ENHANCED_CRAFTING_TABLE:
 FM_FAST_FURNACE:
   description:
   - '&7En mere nyttig vanilla-ovn.'
-  name: '&aHurtig ovn'
+  name: 'Hurtig ovn'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -90,7 +90,7 @@ FM_FAST_FURNACE:
 FM_FAST_GRIND_STONE:
   description:
   - '&7En mere nyttig slibesten.'
-  name: '&aHurtig slibesten'
+  name: 'Hurtig slibesten'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -101,7 +101,7 @@ FM_FAST_GRIND_STONE:
 FM_FAST_INFINITY_WORKBENCH:
   description:
   - '&7En mere nyttig uendelighedsarbejdsbænk.'
-  name: '&aHurtig uendelighedsarbejdsbænk'
+  name: 'Hurtig uendelighedsarbejdsbænk'
   stats:
   - '&8⇨ &e⚡ &7100000000 J buffer'
   - '&8⇨ &e⚡ &710000000 J pr. fremstilling'
@@ -112,7 +112,7 @@ FM_FAST_INFINITY_WORKBENCH:
 FM_FAST_JUICER:
   description:
   - '&7En mere nyttig juicepresser.'
-  name: '&aHurtig juicepresser'
+  name: 'Hurtig juicepresser'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -123,7 +123,7 @@ FM_FAST_JUICER:
 FM_FAST_MAGIC_WORKBENCH:
   description:
   - '&7En mere nyttig magisk arbejdsbænk.'
-  name: '&aHurtig magisk arbejdsbænk'
+  name: 'Hurtig magisk arbejdsbænk'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -134,7 +134,7 @@ FM_FAST_MAGIC_WORKBENCH:
 FM_FAST_MOB_DATA_INFUSER:
   description:
   - '&7En mere nyttig mobdatainfuser.'
-  name: '&aHurtig mobdatainfuser'
+  name: 'Hurtig mobdatainfuser'
   stats:
   - '&8⇨ &e⚡ &7200000 J buffer'
   - '&8⇨ &e⚡ &720000 J pr. fremstilling'
@@ -145,7 +145,7 @@ FM_FAST_MOB_DATA_INFUSER:
 FM_FAST_ORE_CRUSHER:
   description:
   - '&7En mere nyttig malmknuser.'
-  name: '&aHurtig malmknuser'
+  name: 'Hurtig malmknuser'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -156,7 +156,7 @@ FM_FAST_ORE_CRUSHER:
 FM_FAST_ORE_WASHER:
   description:
   - '&7En mere nyttig malmvasker.'
-  name: '&aHurtig malmvasker'
+  name: 'Hurtig malmvasker'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -167,7 +167,7 @@ FM_FAST_ORE_WASHER:
 FM_FAST_PANNING_MACHINE:
   description:
   - '&7En mere nyttig automatisk guldvaskemaskine.'
-  name: '&aHurtig guldvaskemaskine'
+  name: 'Hurtig guldvaskemaskine'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -178,7 +178,7 @@ FM_FAST_PANNING_MACHINE:
 FM_FAST_PRESSURE_CHAMBER:
   description:
   - '&7Et mere nyttigt trykkammer.'
-  name: '&aHurtigt trykkammer'
+  name: 'Hurtigt trykkammer'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -189,7 +189,7 @@ FM_FAST_PRESSURE_CHAMBER:
 FM_FAST_SMELTERY:
   description:
   - '&7Et mere nyttigt smelteværk.'
-  name: '&aHurtigt smelteværk'
+  name: 'Hurtigt smelteværk'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -200,7 +200,7 @@ FM_FAST_SMELTERY:
 FM_FAST_TABLE_SAW:
   description:
   - '&7En mere nyttig bordsav.'
-  name: '&aHurtig bordsav'
+  name: 'Hurtig bordsav'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J pr. fremstilling'
@@ -211,7 +211,7 @@ FM_FAST_TABLE_SAW:
 FM_STACKED_ANCIENT_PEDESTAL:
   description:
   - '&74 ældgamle piedestaller i 1.'
-  name: '&6Stablet ældgammel piedestal'
+  name: 'Stablet ældgammel piedestal'
   type:
   - '&7&oRessource'
   usage:
