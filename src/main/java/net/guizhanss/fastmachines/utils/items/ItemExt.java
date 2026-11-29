@@ -86,8 +86,8 @@ public final class ItemExt {
         if (Slimefun.instance() != null) {
             Optional<String> sfIdThis = Slimefun.getItemDataService().getItemData(thisMeta);
             Optional<String> sfIdOther = Slimefun.getItemDataService().getItemData(otherMeta);
-            if (sfIdThis.isPresent() && sfIdOther.isPresent()) {
-                return sfIdThis.get().equals(sfIdOther.get());
+            if (sfIdThis.isPresent() || sfIdOther.isPresent()) {
+                return sfIdThis.equals(sfIdOther);
             }
         }
 
