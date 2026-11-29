@@ -12,7 +12,7 @@ import io.github.thebusybiscuit.slimefun5.core.handlers.ItemUseHandler;
 import io.github.thebusybiscuit.slimefun5.core.services.sounds.SoundEffect;
 import io.github.thebusybiscuit.slimefun5.implementation.SlimefunItems;
 import io.github.thebusybiscuit.slimefun5.implementation.items.blocks.UnplaceableBlock;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 
 import net.guizhanss.fastmachines.libs.guizhanlib.items.Items;
 import net.guizhanss.fastmachines.libs.guizhanlib.utils.InventoryUtil;
@@ -34,7 +34,7 @@ public class StackedAncientPedestal extends UnplaceableBlock {
             if (SlimefunItemExt.isDisabledIn(pedestal.item(), p.getWorld())) {
                 return;
             }
-            ItemUtils.consumeItem(e.getItem(), true);
+            InventoryCompat.consumeHeldItem(p, e.getHand(), 1, true);
             InventoryUtil.push(p, Items.edit(pedestal, editor -> editor.amount(4)));
             SoundEffect.ANCIENT_ALTAR_START_SOUND.playFor(p);
         };
